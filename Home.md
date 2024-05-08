@@ -47,8 +47,7 @@ The App should use:
 3. an Ionic Native/Cordova/Capacitor plugin.
 - This is implemented in homepage and weather page with a link to met eirean tying into my project well.
         <ion-button (click)="openBrowser()">
-          Met Eireann
-        </ion-button>
+          Met Eireann</ion-button>     
 4. a http client to read JSON data from an external URL.
 - I used OpenWeather API through this link https://openweathermap.org/api. Current weather data.
 5. Data Persistence.
