@@ -53,4 +53,17 @@ The App should use:
 - I used OpenWeather API through this link https://openweathermap.org/api. Current weather data.
 5. Data Persistence.
 - I implemented this using firebase to store signup information. Users once having signed up will not have to again.
+- This is also implemented on the weather page. Inside weather.page.ts: 
+  async load() {
+    await this.storage.create();
+    const storedTasks = await this.storage.get('weather');
+    if (storedTasks) {
+      this.weather = storedTasks;
+    }
+  }
+
+  private async save() {
+    await this.storage.set('weather', this.weather);
+  }
+The function is then called in searchWeather()
 
