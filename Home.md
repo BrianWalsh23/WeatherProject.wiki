@@ -15,5 +15,42 @@ The details entered onto this page are linked with firebase as seen in this pict
 
 ![Pic3](https://github.com/BrianWalsh23/WeatherProject/assets/127951095/60878db5-0843-4214-8dae-f3ae68642ac7)
 
-
+You can see the Firebase implementation in the file auth.service.ts.
 This helps with data persistance as you will not have to sign-up each time you run the program.
+
+If you choose to login you are taken to the loginscreen:
+
+![Pic4](https://github.com/BrianWalsh23/WeatherProject/assets/127951095/4854b105-a483-458d-bd0e-5bf80fe316e3)
+
+Once you have successfully logged in or signed up you are taken to the weather API.
+Here is a picture of what it looked like initially.
+
+![Pic5](https://github.com/BrianWalsh23/WeatherProject/assets/127951095/06a9162f-9487-45b2-a41c-f095e4b094f0)
+
+You can search any city in the world and get back:
+* Current temperature
+* Expected temperature
+* Current weather
+* Humidity
+* Wind Speed
+* Visibility
+* UV Index
+* Aqi Description
+
+To satisfy the minimum requirements: 
+
+The App should use:
+1. the built-in Data Binding properties – e.g. interpolation, two-way data binding.
+- My project uses built in Data Bidning properties
+2. navigation - At some point your app must navigate between at least 4 pages.
+- My project navigates through homepage, signup, loginscreen and weather pages
+3. an Ionic Native/Cordova/Capacitor plugin.
+- This is implemented in homepage and weather page with a link to met eirean tying into my project well.
+        <ion-button (click)="openBrowser()">
+          Met Eireann
+        </ion-button>
+4. a http client to read JSON data from an external URL.
+- I used OpenWeather API through this link https://openweathermap.org/api. Current weather data.
+5. Data Persistence.
+- I implemented this using firebase to store signup information. Users once having signed up will not have to again.
+
