@@ -65,4 +65,4 @@ The App should use:
     await this.storage.set('weather', this.weather);
   }
 The function is then called in searchWeather()
-
+When the user searches for a city, the city is saved when the app is closed down and opened again.
