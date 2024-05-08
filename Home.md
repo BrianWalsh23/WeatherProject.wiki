@@ -41,7 +41,7 @@ To satisfy the minimum requirements:
 
 The App should use:
 1. the built-in Data Binding properties – e.g. interpolation, two-way data binding.
-- My project uses built in Data Bidning properties
+- My project uses built in Data Binding properties
 2. navigation - At some point your app must navigate between at least 4 pages.
 - My project navigates through homepage, signup, loginscreen and weather pages
 3. an Ionic Native/Cordova/Capacitor plugin.
